@@ -1,6 +1,6 @@
 import { test, expect, vi ,beforeEach} from "vitest";
 import prisma from "../src/config/prisma.js";
-import { getUser } from "../services/user.service.js";
+import { getUser } from "../src/services/user.service.js";
 
 vi.mock("../src/config/prisma.js", () => ({
   default: {
