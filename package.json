@@ -1,10 +1,10 @@
 {
   "name": "task-manager-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Task Management REST API built with Express, PostgreSQL, Prisma and Redis",
+  "main": "server.js",
   "scripts": {
-    "test": "vitest",
+    "test": "vitest run",
     "test:db": "dotenv -e .env.test -- vitest run",
     "dev": "node --watch server.js",
     "start": "node server.js"
